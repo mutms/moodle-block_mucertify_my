@@ -30,7 +30,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['mucertify_my:addinstance'] = 'Ajouter un nouveau bloc Mes certifications au tableau de bord';
+$string['mucertify_my:addinstance'] = 'Ajouter un bloc Mes certifications';
 $string['mucertify_my:myaddinstance'] = 'Ajouter un nouveau bloc Mes certifications au tableau de bord';
 $string['pluginname'] = 'Mes certifications';
 $string['privacy:metadata'] = 'Le bloc Mes certifications n’enregistre lui-même aucune donnée.';

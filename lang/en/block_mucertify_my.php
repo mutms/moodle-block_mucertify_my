@@ -28,7 +28,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['mucertify_my:addinstance'] = 'Add a new My certifications block to Dashboard';
+$string['mucertify_my:addinstance'] = 'Add a new My certifications block';
 $string['mucertify_my:myaddinstance'] = 'Add a new My certifications block to Dashboard';
 $string['pluginname'] = 'My certifications';
 $string['privacy:metadata'] = 'My certifications block does not store data itself.';

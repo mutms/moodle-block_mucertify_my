@@ -30,7 +30,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['mucertify_my:addinstance'] = 'Neuen Block \'Meine Zertifizierungen\' im Dashboard hinzufügen';
+$string['mucertify_my:addinstance'] = 'Neuen Block \'Meine Zertifizierungen\' hinzufügen';
 $string['mucertify_my:myaddinstance'] = 'Neuen Block \'Meine Zertifizierungen\' im Dashboard hinzufügen';
 $string['pluginname'] = 'Meine Zertifizierungen';
 $string['privacy:metadata'] = 'Der Block „Meine Zertifizierungen“ speichert selbst keine Daten.';

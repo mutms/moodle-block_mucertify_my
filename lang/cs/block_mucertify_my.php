@@ -26,7 +26,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['mucertify_my:addinstance'] = 'Přidat nový blok Moje certifikace na nástěnku';
+$string['mucertify_my:addinstance'] = 'Přidat nový blok Moje certifikace';
 $string['mucertify_my:myaddinstance'] = 'Přidat nový blok Moje certifikace na nástěnku';
 $string['pluginname'] = 'Moje certifikace';
 $string['privacy:metadata'] = 'Blok Moje certifikace sám neukládá žádná data.';

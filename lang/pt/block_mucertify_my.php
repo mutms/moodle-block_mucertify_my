@@ -30,7 +30,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['mucertify_my:addinstance'] = 'Adicionar um novo bloco As minhas certificações ao Painel do utilizador';
+$string['mucertify_my:addinstance'] = 'Adicionar um novo bloco As minhas certificações';
 $string['mucertify_my:myaddinstance'] = 'Adicionar um novo bloco As minhas certificações ao Painel do utilizador';
 $string['pluginname'] = 'As minhas certificações';
 $string['privacy:metadata'] = 'O bloco As minhas certificações não armazena dados por si próprio.';

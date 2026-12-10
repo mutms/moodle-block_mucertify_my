@@ -13,3 +13,7 @@ The format of this change log follows the advice given at [Keep a CHANGELOG](htt
 ### Changed
 
 - Certifications plugin is required, the block is not required by the Certifications plugin any more
+
+### Fixed
+
+- block capability for adding to pages other than Dashboard had a wrong description
